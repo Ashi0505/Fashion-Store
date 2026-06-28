@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | StyleSphere</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h1>StyleSphere</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+    </ul>
+</nav>
+
+<section class="checkout-page">
+
+    <div class="checkout-left">
+
+        <h2>Shipping Details</h2>
+
+        <form id="checkoutForm">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="text" placeholder="Phone Number" required>
+
+            <textarea placeholder="Address" required></textarea>
+
+            <div class="row">
+                <input type="text" placeholder="City" required>
+
+                <input type="text" placeholder="Pincode" required>
+            </div>
+
+            <h2>Payment Details</h2>
+
+            <input type="text" placeholder="Card Number" required>
+
+            <input type="text" placeholder="Card Holder Name" required>
+
+            <div class="row">
+                <input type="text" placeholder="MM/YY">
+
+                <input type="text" placeholder="CVV">
+            </div>
+
+        </form>
+
+    </div>
+
+    <div class="checkout-right">
+
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800"
+             alt="Fashion">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span>₹3998</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span>Free</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Tax</span>
+            <span>₹200</span>
+        </div>
+
+        <hr>
+
+        <div class="summary-row total">
+            <span>Total</span>
+            <span>₹4198</span>
+        </div>
+
+        <button class="pay-btn">
+            Place Order
+        </button>
+
+    </div>
+
+</section>
+
+<script src="checkout.js"></script>
+
+</body>
+</html>
