@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STYLESPHERE | Summer 2026 Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-surface": "#1a1c1c",
+                    "on-primary": "#ffffff",
+                    "primary": "#000000",
+                    "tertiary-fixed": "#dae2fd",
+                    "on-tertiary-container": "#7c839b",
+                    "on-tertiary-fixed-variant": "#3f465c",
+                    "surface-white": "#FFFFFF",
+                    "on-background": "#1a1c1c",
+                    "tertiary-fixed-dim": "#bec6e0",
+                    "on-surface-variant": "#444748",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "on-secondary-fixed": "#271900",
+                    "outline-variant": "#c4c7c7",
+                    "surface": "#f9f9f9",
+                    "surface-tint": "#5f5e5e",
+                    "surface-dim": "#dadada",
+                    "surface-container-high": "#e8e8e8",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#775d2d",
+                    "secondary-container": "#fcd89c",
+                    "text-muted": "#6B7280",
+                    "primary-container": "#1c1b1b",
+                    "surface-container-low": "#f3f3f3",
+                    "on-primary-container": "#858383",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#c8c6c5",
+                    "border-subtle": "#E5E7EB",
+                    "on-tertiary-fixed": "#131b2e",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed-dim": "#e5c188",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary-fixed": "#1c1b1b",
+                    "secondary-fixed": "#ffdea9",
+                    "tertiary-container": "#131b2e",
+                    "outline": "#747878",
+                    "tertiary": "#000000",
+                    "on-secondary-fixed-variant": "#5b4315",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "background": "#f9f9f9",
+                    "secondary": "#755a2a",
+                    "surface-bright": "#f9f9f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "max-width": "1400px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-caps": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "label-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-overlay {
+            background: linear-gradient(to top, rgba(17, 17, 17, 0.4) 0%, rgba(17, 17, 17, 0) 50%);
+        }
+        .nav-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 1px;
+            background: currentColor;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        .nav-underline:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-surface-white text-primary font-body-md selection:bg-primary selection:text-white">
+<!-- Navigation Shell -->
+<nav class="fixed top-0 w-full bg-surface/90 backdrop-blur-md z-50 shadow-sm">
+<div class="flex justify-between items-center px-margin-desktop py-6 w-full max-w-max-width mx-auto">
+<div class="flex-1 hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 nav-underline transition-colors duration-300 hover:text-primary" href="#">COLLECTIONS</a>
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 nav-underline transition-colors duration-300 hover:text-primary" href="#">EDITORIAL</a>
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 nav-underline transition-colors duration-300 hover:text-primary" href="#">NEW ARRIVALS</a>
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 nav-underline transition-colors duration-300 hover:text-primary" href="#">THE ATELIER</a>
+</div>
+<a class="font-display-lg text-[32px] md:text-display-lg tracking-tighter text-primary" href="/">STYLESPHERE</a>
+<div class="flex-1 flex justify-end items-center gap-6">
+<button class="material-symbols-outlined text-primary hover:opacity-60 transition-opacity">search</button>
+<button class="material-symbols-outlined text-primary hover:opacity-60 transition-opacity" data-icon="favorite">favorite</button>
+<button class="material-symbols-outlined text-primary hover:opacity-60 transition-opacity" data-icon="shopping_bag">shopping_bag</button>
+<button class="md:hidden material-symbols-outlined text-primary">menu</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwZNalhO9vvdtMj3jvlFKUdCPl2gPBAnc1eL4ESCMcwOlwWf3KS70ij8f4bsxd2X5bvpXm3MgsdZKkxII3oLCqxlFVKkUHX0NjbTada7_GaKPCJcq3ZtTP8JjpmBKNAZXuA8CxZr_g9oldJCeN_1hqPACv6XJ2m3nP_WI5kHfOdcT-6TwyMu3uyQyxFsQmUdGIiAfpwlS29FA4FCFmTi3uvGuAwNybwp6M8euG10ywyIfQBPg-KPsbKq0HyP8WpysXOelEx3teIAY')">
+</div>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute inset-0 flex flex-col justify-center items-center text-center px-margin-mobile">
+<span class="font-label-caps text-label-caps text-white mb-6 tracking-[0.4em] opacity-90">ESTABLISHED 2024</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-[84px] text-white leading-none mb-12 drop-shadow-2xl">Summer 2026 Collection</h1>
+<a class="group relative px-12 py-4 bg-white text-primary font-label-caps text-label-caps tracking-widest overflow-hidden transition-all duration-500 hover:text-white" href="#explore">
+<span class="relative z-10">DISCOVER</span>
+<div class="absolute inset-0 bg-primary translate-y-full transition-transform duration-500 group-hover:translate-y-0"></div>
+</a>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-white text-4xl font-extralight">expand_more</span>
+</div>
+</section>
+<!-- Aesthetic Intro -->
+<section class="py-section-gap px-margin-desktop max-w-max-width mx-auto" id="explore">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 mb-12 md:mb-0">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8">The Art of Refined Silence</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Our Summer 2026 collection explores the intersection of architectural precision and organic fluid structures. Each piece is a testament to the quiet power of high-end craftsmanship.</p>
+</div>
+<div class="md:col-span-7 flex justify-end">
+<div class="w-full h-[600px] bg-surface-container-low overflow-hidden relative" data-alt="A high-fashion editorial close-up shot of luxurious textured fabric, showcasing intricate weaving patterns in ivory and beige. Soft sunlight hits the material, creating gentle shadows and highlighting the tactile quality. The composition is minimalist and elegant, reflecting a high-end luxury fashion aesthetic with a clean white and neutral color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBByYIRq9znirfJgGQq3vI-igkddPq2yqa89Zp92ICeyUL8c8Bb4vQrWR64GISkAIU6WVbUNrThgFEGq9nDGg2zffRIX2DZURx67wONogveQQeAyGWXCL0ejBhYgnhA91io69v4wsFXBgeU5VXsaWiGjGw9AQSxbIw41oy5kAnqM2sPLtPEc7-b0lI7R8ZNzO-fyV6u6HBmMWjo1EuKNoW05T5zsoFvvPutzwAOyzu5GTSVM4o2YdxFoInep1M49tia-mik0ZRolPQ')">
+</div>
+</div>
+</div>
+</section>
+<!-- Categories Bento-esque Grid -->
+<section class="px-margin-desktop max-w-max-width mx-auto pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter h-[800px] md:h-[600px]">
+<!-- Women's -->
+<a class="group relative md:col-span-1 overflow-hidden h-full" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An editorial fashion portrait of a woman wearing a structured, avant-garde white blazer in a minimalist concrete gallery. The lighting is sharp and dramatic, emphasizing the garment's silhouette. The atmosphere is sophisticated and modern, echoing the Stylesphere brand identity of quiet luxury and high-fashion precision." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKiaoySX5MMe68SWEE5krhl7N9c14DmcGBQL__fZNnvWVUFWOMwk4H0HuKMavrichlQxd33J7GiHvpOD3cSK6qSt2IX5k_zcVNWCarevDEda-jo-tggPhA3lbq_IkdEKeLV-lxMcMxa3aQ2utiejXilSPVzFMcq-ghNoQQO-lbD92I-EXlfmJF3Ie2T7a432Ub0uHGLHFnU8KBTBTPsjmIaob3JebYLzw9rCmNhPGYaor0SIv6cmzBpYJ5dzWwHO7I5t0RFUtDU0I')"></div>
+<div class="editorial-overlay absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-white">Women's</h3>
+<p class="font-label-caps text-white text-[10px] tracking-widest opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all">VIEW COLLECTION</p>
+</div>
+</a>
+<!-- Men's -->
+<a class="group relative md:col-span-1 overflow-hidden h-full" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist photograph of a male model in a tailored linen suit, standing against a sun-drenched architectural wall in Southern Italy. The mood is relaxed yet extremely refined, capturing the essence of Mediterranean luxury. High-key lighting highlights the natural textures of the clothing against a neutral background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKgnFJ40F6w8DHl9yL_rOQTR0o-8O0WT1568VQZftPgWFI4f2brIOnLXZIiSenoVqI9RzkaSvl8qIO6E8b760t2rlckJMZubbqiyHC6wN8QTlOxLH2BJ_am-12BzEIsZU10TKh9FhHiCZY4sntqyKhsOpj8h7jOTluVf2hbdo4wTIDZqyNUJ19P5pDTBDfa_4kr7VF2Kus-6Re0B_4aDTtiZ2zYFGylbEIvhCITCE_vf8lt36TCFDOUWiB7wz3GWIyozF-hqORo3g')"></div>
+<div class="editorial-overlay absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-white">Men's</h3>
+<p class="font-label-caps text-white text-[10px] tracking-widest opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all">VIEW COLLECTION</p>
+</div>
+</a>
+<!-- Accessories -->
+<a class="group relative md:col-span-1 overflow-hidden h-full" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A macro photography shot of luxury leather accessories, including a sleek black handbag and gold-accented jewelry, arranged on a marble surface. The lighting is soft and focused, creating a high-end commercial aesthetic. The color palette is restricted to black, white, and gold, embodying sophisticated minimalist design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwoc7Z_sE1Kuf9zslcT5rY0bizMGl1clgpzmKsbR5214C8vkH7emu7K2e4jMjsXyzzkb591fL8g_B96vR1oYZtgXrHYMUtNJwpwVolvUIKISexHgNRr1E1s63Rt0aR_AbhWRYhjZlfx-3NRgpkrOhnkPmHzTnGlyLTxSKvfKhAMFTKj5YF8jWp5lxVf0gLjCyyTc22prnX34yc__gLadQ1LFpVrf4FBVYCgN7qkHKaM44--XYzSdZHLsGrqsvheLRNXz1Bed7BShk')"></div>
+<div class="editorial-overlay absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-white">Accessories</h3>
+<p class="font-label-caps text-white text-[10px] tracking-widest opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all">VIEW COLLECTION</p>
+</div>
+</a>
+<!-- Footwear -->
+<a class="group relative md:col-span-1 overflow-hidden h-full" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A studio shot of minimalist leather footwear against a pure white background. The shoes are designed with clean lines and premium materials. Soft shadows give depth to the scene while maintaining a bright, airy editorial look typical of premium fashion lookbooks. Minimalist and high-contrast styling." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGE0x4VVtwYivpNKiNzUbW7nWlM9Qo-a8FLiexM1tXhCwQCqvQbPc30dZ4Ru1FGQRzmJJE0Jm24xKclc9hgJAjU-5t73h6wLxGiwFLAUVg09nB_OpVVgqUx0a3jvfLN8QGW4RJY812KS7fk4UG4JTCvrA-9DDp-2J-5GXg9n7pzUSjSNHdAK6rNAmTWYxQW0SouB6JIUhv5CDtmBK5glItQw_M75FesE7wj00WI3NZlIVe2VKyhp4oF5sEA6VuaAFm0FxN1KquTuk')"></div>
+<div class="editorial-overlay absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="font-headline-md text-white">Footwear</h3>
+<p class="font-label-caps text-white text-[10px] tracking-widest opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all">VIEW COLLECTION</p>
+</div>
+</a>
+</div>
+</section>
+<!-- Newsletter / Editorial CTA -->
+<section class="bg-surface py-section-gap">
+<div class="px-margin-desktop max-w-max-width mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-6">Join the Atelier</h2>
+<p class="font-body-lg text-on-surface-variant mb-12 max-w-xl mx-auto">Receive early access to limited editions and behind-the-scenes editorial content from our designers.</p>
+<form class="max-w-md mx-auto flex flex-col md:flex-row gap-4">
+<input class="flex-grow bg-transparent border-b border-primary py-4 px-2 font-label-caps text-[10px] tracking-widest focus:ring-0 focus:border-primary-container outline-none placeholder:text-outline" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="bg-primary text-white font-label-caps text-label-caps px-8 py-4 tracking-widest hover:bg-on-surface-variant transition-colors">SUBSCRIBE</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full mt-section-gap bg-surface-container-low">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-max-width mx-auto">
+<div class="col-span-1 md:col-span-1">
+<a class="font-display-lg text-headline-md text-primary mb-8 block" href="/">STYLESPHERE</a>
+<p class="text-on-surface-variant text-body-md max-w-xs">Curating the future of fashion through architectural precision and minimalist aesthetics.</p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps tracking-widest mb-4">COLLECTIONS</span>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Women's</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Men's</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">The Atelier</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">New Arrivals</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps tracking-widest mb-4">SERVICES</span>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">CONCIERGE</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">SHIPPING</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">RETURNS</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">SUSTAINABILITY</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps tracking-widest mb-4">FOLLOW</span>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">INSTAGRAM</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">VOGUE RUNWAY</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">TIKTOK</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="#">LEGAL</a>
+</div>
+</div>
+<div class="px-margin-desktop py-8 max-w-max-width mx-auto border-t border-outline-variant/30 text-center">
+<p class="font-body-md text-[10px] tracking-[0.2em] text-on-surface-variant">© 2024 STYLESPHERE. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<script>
+        // Smooth reveal animations on scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+        });
+
+        // Hover effect for category cards
+        const cards = document.querySelectorAll('.group.relative.overflow-hidden');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const img = card.querySelector('div[style*="background-image"]');
+                if (img) img.style.transform = 'scale(1.1)';
+            });
+            card.addEventListener('mouseleave', () => {
+                const img = card.querySelector('div[style*="background-image"]');
+                if (img) img.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>
