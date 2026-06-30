@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+  .editorial-overlay {
+    background: linear-gradient(to top, rgba(17, 17, 17, 0.4) 0%, rgba(17, 17, 17, 0) 50%);
+  }
+  .nav-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    width: 0;
+    height: 1px;
+    background: currentColor;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+  }
+  .nav-underline:hover::after {
+    width: 100%;
+  }
+  
+  /* Fix for floating labels overlapping input text */
+  .floating-label-input input:focus ~ label,
+  .floating-label-input input:not(:placeholder-shown) ~ label {
+    transform: translateY(-1rem) scale(0.75);
+  }
+  .floating-label-input input:focus ~ label {
+    color: var(--color-primary, #111111);
+  }
+}
+

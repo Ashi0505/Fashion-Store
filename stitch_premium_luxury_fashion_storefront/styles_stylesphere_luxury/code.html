@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxury Fashion Brand</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --white: #FFFFFF;
+            --off-white: #FAFAFA;
+            --black: #111111;
+            --gray: #6B7280;
+            --gold: #C5A46D;
+            --light-gray: #E5E7EB;
+            --max-width: 1400px;
+            --transition: all 0.3s ease-out;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--white);
+            border-bottom: 1px solid var(--light-gray);
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--black);
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--black);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            display: inline-block;
+            background: var(--black);
+            color: var(--white);
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            border: 1px solid var(--black);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--black);
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--black);
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            border: 1px solid var(--black);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-secondary:hover {
+            background: var(--black);
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 0;
+            background: var(--off-white);
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 64px;
+            margin-bottom: 24px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        /* Products Section */
+        .featured {
+            padding: 100px 0;
+        }
+
+        .featured h2 {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 60px;
+        }
+
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .product-card {
+            background: var(--white);
+            transition: var(--transition);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .product-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .product-card .price {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 100px 0;
+            background: var(--off-white);
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 48px;
+            margin-bottom: 30px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--gray);
+            font-size: 18px;
+            line-height: 2;
+        }
+
+        /* Footer */
+        footer {
+            padding: 80px 0;
+            border-top: 1px solid var(--light-gray);
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-bottom: 40px;
+        }
+
+        .footer-links a {
+            color: var(--black);
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        .copyright {
+            color: var(--gray);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* Responsiveness */
+        @media (max-width: 1024px) {
+            .hero h2 { font-size: 48px; }
+            .container { padding: 0 30px; }
+        }
+
+        @media (max-width: 768px) {
+            nav ul { display: none; }
+            .hero { padding: 80px 0; }
+            .hero h2 { font-size: 36px; }
+            .product-container { grid-template-columns: 1fr; }
+            .product-card img { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+<nav>
+<div class="container">
+<h1>Maison Luxe</h1>
+<ul>
+<li><a href="#">Collections</a></li>
+<li><a href="#">Bespoke</a></li>
+<li><a href="#">Atelier</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</div>
+</nav>
+<main>
+<section class="hero">
+<div class="container">
+<h2>The Art of Elegance</h2>
+<p>Discover our Spring/Summer 2024 collection, where timeless craftsmanship meets modern silhouettes.</p>
+<div style="display: flex; gap: 20px; justify-content: center;">
+<a class="btn-primary" href="#">Shop Collection</a>
+<a class="btn-secondary" href="#">View Lookbook</a>
+</div>
+</div>
+</section>
+<section class="featured">
+<div class="container">
+<h2>New Arrivals</h2>
+<div class="product-container">
+<div class="product-card">
+<img alt="Silk Dress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ0oPfAeb5FBxEvB9yfxVmCdKJT2_bsTSJH87X5kEVFk1bCx4M4ccVE_3EjvdTQ60vrTxtkXo3-TAwRJLjdK9fu1IryH6T_3ADxAo5RIefX2rpwNcU8GA3BbgAVdoyp075-PHexAh_mTeACgeDWTRhpl3szwZXQzVHQZUbqFdw1bissp7g1HgEYuzP-vAjH9GV_uPfBtU74HCnKuCkj3sY1TY7BYiz6EB75f_yBfA5g325AYhZyJiqA9rgMO91KQaDJF9VsVrJs08"/>
+<h3>Tailored Silk Dress</h3>
+<p class="price">$1,250</p>
+<button class="btn-secondary" style="padding: 10px 25px; font-size: 12px;">Add to Bag</button>
+</div>
+<div class="product-card">
+<img alt="Cashmere Coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCS5_x3-n47cvoE3Knn4PZXNGqgjiGddtmuuOuaKhHaHaZKI_7kJDi5AkN8PmWqLNP8e-7Hrw_pbmPntHujImfEP5scIK_nyG5DMqfskXln1FXPwHKaNOceWx98lMgTOxQQKVsbWbc1PpbYxUQN3Kt6XGH1doZHd_i1cfGkCBYOCvFIlawDc8qplB8XVBWMNiaiDgat8I_G_bfqMtlZ-zmZA5-eHRFK9-YPt0K39QDn86Y50ZI4MbTSiJnyLQb7jUZ0Mm2dk6zxt0"/>
+<h3>Cashmere Overcoat</h3>
+<p class="price">$2,400</p>
+<button class="btn-secondary" style="padding: 10px 25px; font-size: 12px;">Add to Bag</button>
+</div>
+<div class="product-card">
+<img alt="Leather Bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9aaqFI8mrf9IukR0cK0K2kxzuYEwioxkOuc-Z45fANVuNfXO7qI130tFPoiJy0MkVhVvh9co9QqNdNYDjv-qM45uwXiKSh5AIVuCYt6rN7KZkmELGit3zPw9CWlrPdzq3UxZxDFxp8xp4mg3uyGuOGeLr1uODx7PzQbq3XrocKjQDvIR10XUaBRJwRKqnIn4u_5Ntp0RxKpzV3r4IZrIbFlzvEX0TNvJ-u99UP1mjayPOnAKeVwhAgQ6KTZvxNUvR1MI3sufzKEM"/>
+<h3>Sculpted Leather Tote</h3>
+<p class="price">$890</p>
+<button class="btn-secondary" style="padding: 10px 25px; font-size: 12px;">Add to Bag</button>
+</div>
+</div>
+</div>
+</section>
+<section class="about">
+<div class="container">
+<h2>Our Heritage</h2>
+<p>Founded on the principles of uncompromising quality and exquisite detail, Maison Luxe has been the destination for discerning individuals for over a century. Each piece is meticulously crafted in our heritage atelier using the world's finest sustainable materials.</p>
+</div>
+</section>
+</main>
+<footer>
+<div class="container">
+<div class="footer-links">
+<a href="#">Privacy Policy</a>
+<a href="#">Terms of Service</a>
+<a href="#">Sustainability</a>
+<a href="#">Careers</a>
+</div>
+<p class="copyright">© 2024 MAISON LUXE. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</body></html>
