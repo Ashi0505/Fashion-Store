@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Login | STYLESPHERE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#000000",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "outline": "#747878",
+                        "on-surface-variant": "#444748",
+                        "error": "#ba1a1a",
+                    },
+                    fontFamily: {
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "body-md": ["Montserrat"],
+                        "display-lg": ["Playfair Display"],
+                        "label-caps": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-primary font-body-md min-h-screen flex flex-col">
+
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm border-b border-gray-100">
+        <div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+            <a class="font-display-lg text-2xl tracking-tighter text-primary" href="index.html">STYLESPHERE</a>
+        </div>
+    </nav>
+
+    <main class="min-h-screen pt-24 bg-gradient-to-br from-stone-100 via-amber-50 to-gray-200">
+
+        <div class="max-w-7xl mx-auto rounded-3xl overflow-hidden shadow-2xl grid lg:grid-cols-2 min-h-[85vh] bg-white">
+
+            <!-- Left Image -->
+            <div class="relative hidden lg:block">
+
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80"
+                    class="absolute inset-0 w-full h-full object-cover" alt="Fashion">
+
+                <div class="absolute inset-0 bg-black/35"></div>
+
+                <div class="absolute bottom-12 left-12 text-white">
+
+                    <p class="uppercase tracking-[8px] text-sm mb-4">
+                        StyleSphere
+                    </p>
+
+                    <h1 class="text-6xl font-bold leading-tight">
+                        Fashion<br>
+                        Begins<br>
+                        Here.
+                    </h1>
+
+                    <p class="mt-6 text-lg opacity-90 max-w-sm">
+                        Curated luxury collections inspired by timeless elegance.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Login -->
+            <div class="flex items-center justify-center bg-white px-12">
+
+                <div class="w-full max-w-md">
+
+                    <p class="uppercase tracking-[5px] text-gray-400 text-sm mb-2">
+                        Welcome Back
+                    </p>
+
+                    <h2 class="text-5xl font-bold mb-3">
+                        Sign In
+                    </h2>
+
+                    <p class="text-gray-500 mb-10">
+                        Continue your premium shopping experience.
+                    </p>
+
+                    <form id="login-form" class="space-y-6"
+                        onsubmit="event.preventDefault(); Auth.login(document.getElementById('email').value,document.getElementById('password').value);">
+
+                        <div>
+
+                            <label class="text-sm font-semibold">
+                                Email
+                            </label>
+
+                            <input id="email" type="email" required
+                                class="w-full mt-2 p-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-black outline-none">
+
+                        </div>
+
+                        <div>
+
+                            <label class="text-sm font-semibold">
+                                Password
+                            </label>
+
+                            <input id="password" type="password" required
+                                class="w-full mt-2 p-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-black outline-none">
+
+                        </div>
+
+                        <button class="w-full bg-black text-white py-4 rounded-xl hover:bg-gray-800 duration-300">
+
+                            Sign In
+
+                        </button>
+
+                    </form>
+
+                    <div class="mt-8 text-center">
+
+                        <p class="text-gray-500">
+
+                            Don't have an account?
+
+                            <a href="signup.html" class="font-semibold underline">
+
+                                Create One
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="utils.js"></script>
+</body>
+
+</html>

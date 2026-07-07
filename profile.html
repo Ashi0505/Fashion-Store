@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile | STYLESPHERE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: "#000000",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f3f3f3",
+                },
+                fontFamily: {
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"],
+                },
+            }
+        }
+    }
+</script>
+<style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+</style>
+</head>
+<body class="bg-white text-primary font-body-md min-h-screen flex flex-col">
+
+<nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm border-b border-gray-100">
+    <div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <a class="font-display-lg text-2xl tracking-tighter text-primary" href="index.html">STYLESPHERE</a>
+        <div class="flex gap-4">
+            <a href="orders.html" class="font-label-caps text-xs tracking-widest hover:text-gray-600">MY ORDERS</a>
+            <button onclick="Auth.logout()" class="font-label-caps text-xs tracking-widest text-red-600 hover:text-red-800 ml-4">LOGOUT</button>
+        </div>
+    </div>
+</nav>
+
+<main class="flex-grow flex items-center justify-center mt-24 py-12 px-4">
+    <div class="w-full max-w-md bg-surface-container-low p-12 rounded-lg shadow-sm border border-gray-100 text-center">
+        <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-6 flex items-center justify-center">
+            <span class="material-symbols-outlined text-4xl text-gray-500">person</span>
+        </div>
+        <h1 id="profile-name" class="font-headline-lg text-3xl mb-2">Loading...</h1>
+        <p id="profile-email" class="text-gray-500 font-body-md mb-8">...</p>
+        
+        <div class="space-y-4 border-t border-gray-200 pt-8">
+            <a href="orders.html" class="block w-full border border-primary text-primary font-label-caps tracking-widest py-3 hover:bg-gray-50 transition-colors">
+                VIEW ORDER HISTORY
+            </a>
+            <button onclick="window.location.href='index.html'" class="block w-full bg-primary text-white font-label-caps tracking-widest py-3 hover:bg-gray-800 transition-colors">
+                CONTINUE SHOPPING
+            </button>
+        </div>
+    </div>
+</main>
+
+<script src="utils.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        if (!Auth.requireAuth()) return;
+        
+        const user = Auth.getUser();
+        document.getElementById('profile-name').textContent = user.name;
+        document.getElementById('profile-email').textContent = user.email;
+    });
+</script>
+</body>
+</html>

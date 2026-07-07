@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STYLESPHERE | Curated Collections</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary": "#ffffff",
+                "inverse-surface": "#2f3131",
+                "on-surface": "#1a1c1c",
+                "on-primary": "#ffffff",
+                "primary": "#000000",
+                "tertiary-fixed": "#dae2fd",
+                "on-tertiary-container": "#7c839b",
+                "on-tertiary-fixed-variant": "#3f465c",
+                "surface-white": "#FFFFFF",
+                "on-background": "#1a1c1c",
+                "tertiary-fixed-dim": "#bec6e0",
+                "on-surface-variant": "#444748",
+                "surface-container-lowest": "#ffffff",
+                "surface-variant": "#e2e2e2",
+                "on-secondary-fixed": "#271900",
+                "outline-variant": "#c4c7c7",
+                "surface": "#f9f9f9",
+                "surface-tint": "#5f5e5e",
+                "surface-dim": "#dadada",
+                "surface-container-high": "#e8e8e8",
+                "error-container": "#ffdad6",
+                "on-secondary-container": "#775d2d",
+                "secondary-container": "#fcd89c",
+                "text-muted": "#6B7280",
+                "primary-container": "#1c1b1b",
+                "surface-container-low": "#f3f3f3",
+                "on-primary-container": "#858383",
+                "error": "#ba1a1a",
+                "inverse-primary": "#c8c6c5",
+                "border-subtle": "#E5E7EB",
+                "on-tertiary-fixed": "#131b2e",
+                "on-primary-fixed-variant": "#474646",
+                "on-secondary": "#ffffff",
+                "on-error": "#ffffff",
+                "surface-container": "#eeeeee",
+                "secondary-fixed-dim": "#e5c188",
+                "primary-fixed": "#e5e2e1",
+                "on-primary-fixed": "#1c1b1b",
+                "secondary-fixed": "#ffdea9",
+                "tertiary-container": "#131b2e",
+                "outline": "#747878",
+                "tertiary": "#000000",
+                "on-secondary-fixed-variant": "#5b4315",
+                "surface-container-highest": "#e2e2e2",
+                "inverse-on-surface": "#f0f1f1",
+                "on-error-container": "#93000a",
+                "primary-fixed-dim": "#c8c6c5",
+                "background": "#f9f9f9",
+                "secondary": "#755a2a",
+                "surface-bright": "#f9f9f9"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "margin-desktop": "64px",
+                "max-width": "1400px",
+                "margin-mobile": "20px",
+                "gutter": "24px",
+                "section-gap": "120px"
+            },
+            "fontFamily": {
+                "headline-lg": ["Playfair Display"],
+                "body-lg": ["Montserrat"],
+                "body-md": ["Montserrat"],
+                "display-lg": ["Playfair Display"],
+                "display-lg-mobile": ["Playfair Display"],
+                "label-caps": ["Montserrat"],
+                "headline-md": ["Playfair Display"],
+                "label-md": ["Montserrat"]
+            },
+            "fontSize": {
+                "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "label-caps": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .product-card-shadow {
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.04);
+        }
+        .editorial-zoom:hover img {
+            transform: scale(1.05);
+        }
+        .floating-label-input:focus-within label,
+        .floating-label-input input:not(:placeholder-shown) + label {
+            transform: translateY(-1.5rem) scale(0.85);
+            color: #111111;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full bg-surface/90 backdrop-blur-md z-50 shadow-sm">
+<div class="flex justify-between items-center px-margin-desktop py-6 w-full max-w-max-width mx-auto">
+<a class="font-display-lg text-headline-md tracking-tighter text-primary" href="#">STYLESPHERE</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-primary border-b border-primary pb-1 transition-colors duration-300" href="#">COLLECTIONS</a>
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 hover:text-primary transition-colors duration-300" href="#">EDITORIAL</a>
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 hover:text-primary transition-colors duration-300" href="#">NEW ARRIVALS</a>
+<a class="font-label-caps text-label-caps tracking-[0.1em] text-on-surface-variant pb-1 hover:text-primary transition-colors duration-300" href="#">THE ATELIER</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-primary hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="relative text-primary hover:opacity-70 transition-opacity" onclick="window.location.href='cart.html'">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span id="cart-badge" class="absolute -top-1 -right-2 bg-error text-white rounded-full h-4 w-4 text-[10px] flex items-center justify-center hidden">0</span>
+</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-section-gap">
+<section class="max-w-max-width mx-auto px-margin-desktop py-12" id="product-detail-container">
+    <!-- Details rendered via JS -->
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest w-full mt-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-max-width mx-auto">
+<div class="col-span-1 md:col-span-1">
+<h2 class="font-display-lg text-headline-md text-primary mb-6">STYLESPHERE</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 max-w-xs">Elevating the digital experience of high-fashion curation through meticulous design and precision.</p>
+<div class="flex space-x-4">
+<a class="w-8 h-8 flex items-center justify-center text-primary hover:opacity-70 transition-opacity" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-8 h-8 flex items-center justify-center text-primary hover:opacity-70 transition-opacity" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-8 h-8 flex items-center justify-center text-primary hover:opacity-70 transition-opacity" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-label-caps text-label-caps tracking-widest text-primary mb-2">SERVICES</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">CONCIERGE</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">SHIPPING</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">RETURNS</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-label-caps text-label-caps tracking-widest text-primary mb-2">PHILOSOPHY</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">SUSTAINABILITY</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">LEGAL</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">PRIVACY</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-label-caps text-label-caps tracking-widest text-primary mb-2">NEWSLETTER</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Join our inner circle for exclusive atelier access.</p>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary text-label-caps" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="absolute right-0 bottom-2 text-primary">
+<span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-outline-variant/30 max-w-max-width mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-label-caps text-[10px] text-on-surface-variant">© 2024 STYLESPHERE. ALL RIGHTS RESERVED.</span>
+<div class="flex space-x-6">
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary" href="#">X / TWITTER</a>
+<a class="font-label-caps text-[10px] text-on-surface-variant hover:text-primary" href="#">VOGUE RUNWAY</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for search focus
+        const searchInput = document.getElementById('product-search');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('is-focused');
+        });
+        searchInput.addEventListener('blur', () => {
+            if (searchInput.value === '') {
+                searchInput.parentElement.classList.remove('is-focused');
+            }
+        });
+
+        // Sticky Nav Shadow logic
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+<script src="utils.js"></script>
+<script src="products.js"></script>
+<script src="products.js"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = parseInt(params.get("id"));
+const prod = products.find(p => p.id === id);
+
+if (prod) {
+    let sizeOptions = prod.sizes.map(s => `<label class="cursor-pointer border border-gray-300 rounded px-4 py-2 hover:border-primary peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white transition-colors"><input type="radio" name="size" value="${s}" class="hidden peer" required><span>${s}</span></label>`).join('');
+    
+    let colorOptions = prod.colors.map(c => `<label class="cursor-pointer border border-gray-300 rounded px-4 py-2 hover:border-primary peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white transition-colors"><input type="radio" name="color" value="${c}" class="hidden peer" required><span>${c}</span></label>`).join('');
+    
+    let galleryHTML = prod.gallery.map(img => `<img src="${img}" class="w-full rounded-lg product-card-shadow mb-4 cursor-pointer hover:opacity-80 transition-opacity" onclick="document.getElementById('main-image').src='${img}'">`).join('');
+
+    document.getElementById("product-detail-container").innerHTML = `
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+        <div class="md:col-span-2 hidden md:flex flex-col gap-4">
+            ${galleryHTML}
+        </div>
+        <div class="md:col-span-5">
+            <img id="main-image" src="${prod.image}" class="w-full rounded-lg product-card-shadow transition-transform duration-500">
+        </div>
+        <div class="md:col-span-5 flex flex-col justify-start">
+            <h1 class="font-display-lg text-4xl mb-2">${prod.name}</h1>
+            <div class="flex items-center gap-4 mb-6">
+                <p class="font-label-caps text-on-surface-variant tracking-widest text-xs">${prod.category}</p>
+                <div class="flex items-center text-secondary text-sm">
+                    <span class="material-symbols-outlined text-sm">star</span> ${prod.rating}
+                </div>
+            </div>
+            <p class="font-body-md text-2xl font-bold mb-6">$${prod.price} ${prod.oldPrice ? `<del class="text-gray-400 text-lg ml-2 font-normal">$${prod.oldPrice}</del>` : ''}</p>
+            <p class="font-body-md text-on-surface-variant mb-8">${prod.description}</p>
+            
+            <form id="add-to-cart-form" class="space-y-6">
+                <div>
+                    <h4 class="font-label-caps text-xs tracking-widest mb-3">SIZE</h4>
+                    <div class="flex flex-wrap gap-3 text-sm font-label-caps">
+                        ${sizeOptions}
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-label-caps text-xs tracking-widest mb-3">COLOR</h4>
+                    <div class="flex flex-wrap gap-3 text-sm font-label-caps">
+                        ${colorOptions}
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <h4 class="font-label-caps text-xs tracking-widest">QUANTITY</h4>
+                    <div class="flex items-center border border-gray-300 rounded">
+                        <button type="button" class="px-3 py-1 hover:bg-gray-100" onclick="const q=document.getElementById('qty'); q.value=Math.max(1, parseInt(q.value)-1)">-</button>
+                        <input type="number" id="qty" value="1" min="1" max="${prod.stock}" class="w-12 text-center border-none focus:ring-0 p-0 text-sm h-8" readonly>
+                        <button type="button" class="px-3 py-1 hover:bg-gray-100" onclick="const q=document.getElementById('qty'); q.value=Math.min(${prod.stock}, parseInt(q.value)+1)">+</button>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 pt-4">
+                    <button type="submit" class="bg-primary text-white font-label-caps tracking-widest text-xs px-8 py-4 rounded hover:bg-gray-800 transition-colors flex-grow text-center">ADD TO CART</button>
+                    <button type="button" onclick="buyNow()" class="bg-surface-container-high text-primary font-label-caps tracking-widest text-xs px-8 py-4 rounded hover:bg-gray-200 transition-colors flex-grow text-center">BUY NOW</button>
+                    <button type="button" onclick="Wishlist.toggle(products.find(p=>p.id===${prod.id}))" class="border border-gray-300 text-primary px-4 py-4 rounded hover:bg-gray-50 transition-colors flex items-center justify-center">
+                        <span class="material-symbols-outlined">favorite</span>
+                    </button>
+                </div>
+            </form>
+            
+            <div class="mt-12 space-y-4 border-t border-gray-200 pt-8">
+                <details class="group cursor-pointer">
+                    <summary class="font-label-caps text-sm tracking-widest flex justify-between items-center list-none">
+                        DELIVERY & RETURNS
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Free standard shipping on all orders over $500. Returns accepted within 14 days of delivery. Custom and personalized items cannot be returned.</p>
+                </details>
+                <details class="group cursor-pointer">
+                    <summary class="font-label-caps text-sm tracking-widest flex justify-between items-center list-none">
+                        COMPOSITION & CARE
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                    </summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Dry clean only. Do not bleach. Iron on low heat. Store in the provided dust bag.</p>
+                </details>
+            </div>
+        </div>
+    </div>
+    `;
+
+    document.getElementById('add-to-cart-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const size = document.querySelector('input[name="size"]:checked');
+        const color = document.querySelector('input[name="color"]:checked');
+        const qty = parseInt(document.getElementById('qty').value);
+        
+        if(!size) { showToast('Please select a size', 'error'); return; }
+        if(!color) { showToast('Please select a color', 'error'); return; }
+        
+        Cart.addItem(prod, size.value, color.value, qty);
+    });
+} else {
+    document.getElementById("product-detail-container").innerHTML = "<p class='text-center py-20 font-label-caps tracking-widest'>Product not found.</p>";
+}
+
+window.buyNow = function() {
+    const size = document.querySelector('input[name="size"]:checked');
+    const color = document.querySelector('input[name="color"]:checked');
+    if(!size || !color) {
+        showToast('Please select size and color before buying', 'error');
+        return;
+    }
+    Cart.addItem(prod, size.value, color.value, parseInt(document.getElementById('qty').value));
+    if(Auth.requireAuth('checkout.html')) {
+        window.location.href = 'checkout.html';
+    }
+};
+</script>
+</body></html>

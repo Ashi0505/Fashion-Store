@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | STYLESPHERE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: "#000000",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#f3f3f3",
+                    "outline": "#747878",
+                    "on-surface-variant": "#444748",
+                    "error": "#ba1a1a",
+                },
+                fontFamily: {
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"],
+                },
+            }
+        }
+    }
+</script>
+<style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+</style>
+</head>
+<body class="bg-white text-primary font-body-md min-h-screen flex flex-col">
+
+<nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm border-b border-gray-100">
+    <div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <a class="font-display-lg text-2xl tracking-tighter text-primary" href="index.html">STYLESPHERE</a>
+        <button class="font-label-caps text-xs tracking-widest hover:text-gray-600" onclick="window.history.back()">BACK TO CART</button>
+    </div>
+</nav>
+
+<main class="pt-32 pb-24 bg-gradient-to-br from-[#faf7f3] via-[#fffdfb] to-[#f3ede7] min-h-screen">
+
+<section class="max-w-7xl mx-auto px-8">
+
+<div class="text-center mb-16">
+
+<p class="uppercase tracking-[8px] text-sm text-gray-500 mb-3">
+Luxury Checkout
+</p>
+
+<h1 class="text-6xl font-serif mb-4">
+Complete Your Order
+</h1>
+
+<p class="text-gray-500">
+Every detail matters.
+</p>
+
+</div>
+
+<div class="grid lg:grid-cols-3 gap-10">
+
+<!-- LEFT -->
+
+<div class="lg:col-span-2">
+
+<div class="bg-white/80 backdrop-blur-lg rounded-[35px] p-10 shadow-xl border border-gray-100">
+
+<h2 class="text-3xl font-serif mb-8">
+Shipping Information
+</h2>
+
+<form id="checkout-form" class="space-y-6">
+
+<input
+id="address"
+type="text"
+placeholder="Street Address"
+class="w-full rounded-2xl border border-gray-200 p-5 bg-[#fafafa] focus:outline-none focus:border-black transition"
+/>
+
+<div class="grid md:grid-cols-2 gap-5">
+
+<input
+id="city"
+type="text"
+placeholder="City"
+class="rounded-2xl border border-gray-200 p-5 bg-[#fafafa]"
+/>
+
+<input
+id="state"
+type="text"
+placeholder="State"
+class="rounded-2xl border border-gray-200 p-5 bg-[#fafafa]"
+/>
+
+</div>
+
+<input
+id="zip"
+type="text"
+placeholder="PIN Code"
+class="w-full rounded-2xl border border-gray-200 p-5 bg-[#fafafa]"
+/>
+
+<div class="pt-8">
+
+<h2 class="text-3xl font-serif mb-6">
+Payment Method
+</h2>
+
+<div class="space-y-4">
+
+<label class="flex items-center justify-between border rounded-2xl p-5 cursor-pointer hover:border-black transition">
+
+<div>
+
+<h3 class="font-semibold">
+Credit / Debit Card
+</h3>
+
+<p class="text-sm text-gray-500">
+Visa • Mastercard • RuPay
+</p>
+
+</div>
+
+<input
+type="radio"
+name="payment"
+checked
+/>
+
+</label>
+
+<label class="flex items-center justify-between border rounded-2xl p-5 cursor-pointer hover:border-black transition">
+
+<div>
+
+<h3 class="font-semibold">
+UPI
+</h3>
+
+<p class="text-sm text-gray-500">
+PhonePe • Google Pay • Paytm
+</p>
+
+</div>
+
+<input
+type="radio"
+name="payment"
+/>
+
+</label>
+
+<label class="flex items-center justify-between border rounded-2xl p-5 cursor-pointer hover:border-black transition">
+
+<div>
+
+<h3 class="font-semibold">
+Cash on Delivery
+</h3>
+
+<p class="text-sm text-gray-500">
+Pay when delivered
+</p>
+
+</div>
+
+<input
+type="radio"
+name="payment"
+/>
+
+</label>
+
+</div>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div>
+
+<div class="sticky top-32 bg-white rounded-[35px] shadow-2xl p-8 border border-gray-100">
+
+<h2 class="text-3xl font-serif mb-8">
+Order Summary
+</h2>
+
+<div
+id="checkout-items"
+class="space-y-5 mb-8">
+</div>
+
+<hr class="my-6">
+
+<div class="space-y-4 text-gray-700">
+
+<div class="flex justify-between">
+
+<span>Subtotal</span>
+
+<span id="checkout-subtotal">$0.00</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span>Shipping</span>
+
+<span>$50.00</span>
+
+</div>
+
+<div class="flex justify-between">
+
+<span>Tax</span>
+
+<span id="checkout-tax">$0.00</span>
+
+</div>
+
+</div>
+
+<hr class="my-6">
+
+<div class="flex justify-between text-2xl font-bold">
+
+<span>Total</span>
+
+<span id="checkout-total">$0.00</span>
+
+</div>
+
+<button
+class="mt-8 w-full py-5 rounded-full bg-black text-white text-lg hover:bg-neutral-800 transition">
+
+Place Order
+
+</button>
+
+<p class="mt-5 text-center text-sm text-gray-500">
+✨ Secure payment powered by Stylesphere
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="utils.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        if (!Auth.requireAuth()) return;
+        
+        const items = Cart.getItems();
+        if (items.length === 0) {
+            window.location.href = 'cart.html';
+            return;
+        }
+        
+        const itemsContainer = document.getElementById('checkout-items');
+        items.forEach(item => {
+            itemsContainer.innerHTML += `
+                <div class="flex gap-4 items-center">
+                    <img src="${item.image}" class="w-12 h-16 object-cover rounded shadow-sm">
+                    <div class="flex-grow">
+                        <h4 class="font-bold text-sm truncate">${item.name}</h4>
+                        <p class="text-xs text-gray-500">Qty: ${item.quantity} | Size: ${item.size}</p>
+                    </div>
+                    <p class="font-bold text-sm">$${item.price * item.quantity}</p>
+                </div>
+            `;
+        });
+        
+        const totals = Cart.getTotal();
+        document.getElementById('summary-subtotal').textContent = '$' + totals.subtotal.toFixed(2);
+        document.getElementById('summary-shipping').textContent = '$' + totals.shipping.toFixed(2);
+        document.getElementById('summary-tax').textContent = '$' + totals.tax.toFixed(2);
+        document.getElementById('summary-total').textContent = '$' + totals.total.toFixed(2);
+        
+        document.getElementById('checkout-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const payment = document.querySelector('input[name="payment"]:checked').value;
+            
+            const orderData = {
+                items: Cart.getItems(),
+                totals: totals,
+                shippingInfo: {
+                    address: document.getElementById('address').value,
+                    city: document.getElementById('city').value,
+                    state: document.getElementById('state').value,
+                    zip: document.getElementById('zip').value
+                },
+                paymentMethod: payment
+            };
+            
+            Orders.placeOrder(orderData);
+            
+            // Get the order ID that was just placed (last one in array)
+            const allOrders = Orders.getOrders();
+            const latestOrder = allOrders[allOrders.length - 1];
+            
+            Cart.clear();
+            
+            sessionStorage.setItem('latestOrder', JSON.stringify(latestOrder));
+            window.location.href = 'success.html';
+        });
+    });
+</script>
+<script src="checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Women's Wear | STYLESPHERE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: "#000000",
+                    "on-primary": "#ffffff",
+                    secondary: "#755a2a",
+                    "surface-container-low": "#f3f3f3",
+                    "outline": "#747878",
+                    "on-surface-variant": "#444748",
+                    "error": "#ba1a1a",
+                },
+                fontFamily: {
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                },
+            }
+        }
+    }
+</script>
+<style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    .editorial-overlay { background: linear-gradient(to top, rgba(17, 17, 17, 0.4) 0%, rgba(17, 17, 17, 0) 50%); }
+</style>
+</head>
+<body class="bg-white text-primary font-body-md min-h-screen flex flex-col">
+
+<nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm border-b border-gray-100">
+    <div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <a class="font-display-lg text-2xl tracking-tighter text-primary" href="index.html">STYLESPHERE</a>
+        <div class="flex gap-6 items-center flex-1 justify-end">
+            <a href="mens-wear.html" class="font-label-caps text-xs tracking-widest hover:text-secondary">MEN</a>
+            <a href="womens-wear.html" class="font-label-caps text-xs tracking-widest hover:text-secondary">WOMEN</a>
+            <a href="accessories.html" class="font-label-caps text-xs tracking-widest hover:text-secondary">ACCESSORIES</a>
+            <a href="footwear.html" class="font-label-caps text-xs tracking-widest hover:text-secondary">FOOTWEAR</a>
+            <button class="relative text-primary hover:opacity-60 transition-opacity ml-4" onclick="window.location.href='cart.html'">
+                <span class="material-symbols-outlined">shopping_bag</span>
+                <span id="cart-badge" class="absolute -top-1 -right-2 bg-error text-white rounded-full h-4 w-4 text-[10px] flex items-center justify-center hidden">0</span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="flex-grow pt-32 pb-16 px-4 md:px-8 max-w-7xl mx-auto w-full">
+    
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-gray-200 pb-6">
+        <div>
+            <h1 class="font-headline-lg text-4xl md:text-5xl mb-2">Women's Wear</h1>
+            <p class="text-on-surface-variant font-body-md">Discover the latest in premium women's wear.</p>
+        </div>
+        <div class="mt-6 md:mt-0 flex gap-4">
+            <div class="relative">
+                <input type="text" id="search" placeholder="Search..." class="bg-surface-container-low border-none rounded py-2 px-4 focus:ring-1 focus:ring-primary w-48 md:w-64">
+                <span class="material-symbols-outlined absolute right-3 top-2 text-gray-400 text-sm">search</span>
+            </div>
+            <select id="sort-select" class="bg-surface-container-low border-none rounded py-2 px-4 focus:ring-1 focus:ring-primary font-label-caps text-xs">
+                <option value="newest">Newest</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-8">
+        <!-- Sidebar Filters -->
+        <aside class="w-full md:w-64 flex-shrink-0">
+            <div class="sticky top-32">
+                <h3 class="font-label-caps text-sm tracking-widest mb-6 font-semibold">FILTERS</h3>
+                
+                <div class="mb-6">
+                    <h4 class="font-label-caps text-xs tracking-widest mb-3 text-gray-500">PRICE</h4>
+                    <input type="range" id="price-filter" min="0" max="3000" value="3000" class="w-full">
+                    <div class="flex justify-between text-xs mt-2 font-body-md">
+                        <span>$0</span>
+                        <span id="price-display">$3000</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="flex-grow">
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </div>
+
+</main>
+
+<script src="utils.js"></script>
+<script src="products.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // Filter logic specific to this category
+        let currentProducts = products.filter(p => p.category.toLowerCase().includes("women's wear"));
+        
+        const priceFilter = document.getElementById("price-filter");
+        const priceDisplay = document.getElementById("price-display");
+        const sortSelect = document.getElementById("sort-select");
+        
+        function render() {
+            let filtered = currentProducts.filter(p => p.price <= parseInt(priceFilter.value));
+            
+            const sortVal = sortSelect.value;
+            if(sortVal === 'price-low') filtered.sort((a,b) => a.price - b.price);
+            else if(sortVal === 'price-high') filtered.sort((a,b) => b.price - a.price);
+            else if(sortVal === 'rating') filtered.sort((a,b) => b.rating - a.rating);
+            // newest is default order
+            
+            displayProducts(filtered);
+        }
+        
+        priceFilter.addEventListener("input", (e) => {
+            priceDisplay.textContent = "$" + e.target.value;
+            render();
+        });
+        
+        sortSelect.addEventListener("change", render);
+        
+        // Initial render
+        render();
+    });
+</script>
+</body>
+</html>
